@@ -6,13 +6,13 @@
   --color-primary-start: #4A90E2;
   --color-primary-end: #FF9500;
   
-  --radius-xl: 16px;
-  --radius-lg: 12px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
 }
 
 @layer base {
   body {
-    @apply font-sans bg-slate-50 text-slate-900;
+    @apply bg-slate-50 text-slate-900 font-sans;
   }
 }
 
@@ -21,18 +21,9 @@
 }
 
 .gradient-text {
-  @apply bg-linear-to-r from-primary-start to-primary-end bg-clip-text text-transparent;
+  @apply bg-linear-to-r from-[#4A90E2] to-[#FF9500] bg-clip-text text-transparent;
 }
 
 .gradient-bg {
-  @apply bg-linear-to-r from-primary-start to-primary-end;
+  @apply bg-linear-to-r from-[#4A90E2] to-[#FF9500];
 }
-
-.markdown-body h1 { @apply text-2xl font-bold mb-4 mt-6; }
-.markdown-body h2 { @apply text-xl font-bold mb-3 mt-5; }
-.markdown-body h3 { @apply text-lg font-bold mb-2 mt-4; }
-.markdown-body p { @apply mb-4 leading-relaxed; }
-.markdown-body ul { @apply list-disc pl-6 mb-4; }
-.markdown-body ol { @apply list-decimal pl-6 mb-4; }
-.markdown-body li { @apply mb-1; }
-.markdown-body strong { @apply font-semibold; }

@@ -1,5 +1,5 @@
 {
-  "name": "EduSmart AI - Trợ lý Giáo án Số",
-  "description": "Hệ thống hỗ trợ giáo viên chuyển đổi giáo án truyền thống sang định dạng hiện đại tích hợp năng lực số.",
+  "name": "EduPlan AI - Trợ lý Giáo án & Giảng dạy",
+  "description": "Công cụ hỗ trợ giáo viên soạn thảo giáo án chuẩn 5512, tích hợp năng lực số và tạo ngân hàng câu hỏi thông minh với Gemini AI.",
   "requestFramePermissions": []
 }
